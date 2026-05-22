@@ -1,0 +1,73 @@
+/* Dashboard 页面整体、hero、stats、snapshot */
+
+.dashboard-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.dashboard-hero,
+.dashboard-panel {
+  border-radius: var(--tx-radius-xl);
+  background: var(--tx-card-bg);
+  box-shadow: var(--tx-shadow);
+}
+
+.dashboard-hero {
+  padding: 28px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.dashboard-hero__eyebrow {
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  color: #0b7a67;
+  margin-bottom: 10px;
+}
+
+.dashboard-hero__title {
+  margin: 0;
+  font-size: 18px;
+}
+
+.dashboard-hero__stats {
+  display: flex;
+  gap: 14px;
+}
+
+.dashboard-stat-card {
+  min-width: 140px;
+  padding: 18px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.7);
+}
+
+.dashboard-stat-card span {
+  display: block;
+  font-size: 13px;
+  color: var(--tx-muted);
+  margin-bottom: 8px;
+}
+
+.dashboard-stat-card strong {
+  font-size: 28px;
+}
+
+.dashboard-main {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 24px;
+}
+
+.dashboard-panel {
+  padding: 24px;
+}
+
+.dashboard-snapshot {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}

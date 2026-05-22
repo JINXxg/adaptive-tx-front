@@ -1,0 +1,54 @@
+/* 全局重置、字体、body、a、通用变量 */
+:root {
+  --tx-bg: #f5f7fb;
+  --tx-text: #16213e;
+  --tx-muted: #6b7a90;
+  --tx-accent: #10a37f;
+  --tx-accent-dark: #0f766e;
+  --tx-card-bg: rgba(255, 255, 255, 0.82);
+  --tx-card-bg-soft: rgba(255, 255, 255, 0.72);
+  --tx-card-border: rgba(15, 23, 42, 0.08);
+  --tx-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+  --tx-radius-xl: 28px;
+  --tx-radius-lg: 24px;
+  --tx-radius-md: 18px;
+  --tx-radius-sm: 14px;
+   --tx-hover-lift: translateY(-2px);
+  --tx-hover-scale-sm: scale(1.02);
+  --tx-hover-scale-md: scale(1.04);
+  --tx-hover-shadow: 0 14px 28px rgba(15, 23, 42, 0.12);
+  --tx-hover-shadow-accent: 0 14px 28px rgba(16, 163, 127, 0.18);
+  --tx-transition-fast: 0.18s ease;
+  --tx-transition-mid: 0.24s ease;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  font-family: Inter, "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: var(--tx-bg);
+  color: var(--tx-text);
+}
+
+body {
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
